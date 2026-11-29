@@ -32,6 +32,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.andreafilice.lavorami.stationsDB.RoutesMetadata;
 import com.andreafilice.lavorami.supabase.SupabaseAPI;
 import com.andreafilice.lavorami.supabase.SupabaseAuthenticator;
 import com.andreafilice.lavorami.supabase.SupabaseDataManager;
@@ -770,7 +771,7 @@ public class LinesActivity extends AppCompatActivity {
                 String badgeText = badge.getText().toString().toLowerCase();
                 String nameText = name.getText().toString().toLowerCase();
                 String capolineaText = LinesDetailActivity.getCapolinea(this, badgeText).toLowerCase();
-                String routeMetadata = LinesDetailActivity.getRouteMetadata(this, badgeText).toLowerCase();
+                String routeMetadata = RoutesMetadata.getRouteMetadata(this, badgeText).toLowerCase();
 
                 if (query.isEmpty() || badgeText.contains(query) || nameText.contains(query) || capolineaText.contains(query) || routeMetadata.contains(query)) {
                     row.setVisibility(View.VISIBLE);
