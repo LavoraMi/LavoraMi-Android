@@ -26,8 +26,8 @@ android {
         applicationId = "com.andreafilice.lavorami"
         minSdk = 26
         targetSdk = 37
-        versionCode = 78
-        versionName = "2.11.1"
+        versionCode = 79
+        versionName = "2.12.0"
         var buildNumber = "29112026"
 
         resValue("string", "app_version", versionName ?: "1.0.0")
