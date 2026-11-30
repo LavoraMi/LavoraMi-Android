@@ -5792,7 +5792,7 @@ public class STAVStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.40248, 8.97065, "Main", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40253, 8.97119, "Main", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.4026, 8.9724, "Main", "z560"));
-        stations.add(new MetroStation("Vermezzo Naviglio Grande", 45.40269, 8.97352, "Main", "z560"));
+        stations.add(new MetroStation("NO_DRAW", 45.40269, 8.97352, "Main", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40273, 8.97431, "Main", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40278, 8.97535, "Main", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40288, 8.97673, "Main", "z560"));
@@ -5856,7 +5856,7 @@ public class STAVStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.40254, 8.97061, "Ritorno", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40258, 8.97137, "Ritorno", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40268, 8.97288, "Ritorno", "z560"));
-        stations.add(new MetroStation("Vermezzo Naviglio Grande", 45.40274, 8.97375, "Ritorno", "z560"));
+        stations.add(new MetroStation("NO_DRAW", 45.40274, 8.97375, "Ritorno", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40276, 8.9741, "Ritorno", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40283, 8.97506, "Ritorno", "z560"));
         stations.add(new MetroStation("NO_DRAW", 45.40287, 8.97573, "Ritorno", "z560"));
