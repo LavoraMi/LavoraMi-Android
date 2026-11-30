@@ -1488,7 +1488,6 @@ public class STAVStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.37886, 9.02844, "Main", "z553"));
         stations.add(new MetroStation("NO_DRAW", 45.3793, 9.02844, "Main", "z553"));
         stations.add(new MetroStation("Vigano", 45.37938, 9.02843, "Main - Ritorno", "z553"));
-        stations.add(new MetroStation("Vigano", 45.37993, 9.02836, "Ritorno", "z553"));
         stations.add(new MetroStation("NO_DRAW", 45.3811, 9.02824, "Main - Ritorno", "z553"));
         stations.add(new MetroStation("NO_DRAW", 45.38143, 9.02817, "Main - Ritorno", "z553"));
         stations.add(new MetroStation("NO_DRAW", 45.38671, 9.02767, "Main - Ritorno", "z553"));
