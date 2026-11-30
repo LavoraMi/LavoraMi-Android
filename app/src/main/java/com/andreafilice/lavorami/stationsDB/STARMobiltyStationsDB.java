@@ -3494,8 +3494,6 @@ public class STARMobiltyStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.37217, 9.13862, "Main", "z515"));
         stations.add(new MetroStation("NO_DRAW", 45.37225, 9.13861, "Main", "z515"));
         stations.add(new MetroStation("NO_DRAW", 45.3724, 9.13864, "Main", "z515"));
-        stations.add(new MetroStation("ROZZANO-Bissone", 45.37499, 9.14011, "Main", "z515"));
-        stations.add(new MetroStation("ROZZANO-Bissone", 45.37558, 9.14045, "Main", "z515"));
         stations.add(new MetroStation("NO_DRAW", 45.37846, 9.14212, "Main", "z515"));
         stations.add(new MetroStation("NO_DRAW", 45.37874, 9.14228, "Main", "z515"));
         stations.add(new MetroStation("NO_DRAW", 45.37882, 9.14234, "Main", "z515"));
