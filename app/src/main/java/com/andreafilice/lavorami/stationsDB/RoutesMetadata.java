@@ -69,16 +69,16 @@ public class RoutesMetadata {
             case "R40": return "Cremona - Villetta Malagnino - Gazzo Pieve S. Giacomo - Torre De' Picenardi - Piadena - Bozzolo - Marcaria - San Michele In Bosco - Ospitaletto Mantovano - Castellucchio - Mantova";
             case "R41": return "Voghera - Casteggio - Santa Giuletta - Broni - Stradella - Arena Po - Castel S. Giovanni - Sarmato - Rottofreno - San Nicolò - Piacenza";
 
-            case "RE1": return "Laveno - Saronno - Milano";
-            case "RE2": return "Milano - Bergamo";
-            case "RE3": return "Brescia - Iseo - Edolo";
-            case "RE4": return "Domodossola - Milano";
-            case "RE5": return "Porto Ceresio - Varese - Milano";
-            case "RE6": return "Verona - Brescia - Milano";
-            case "RE7": return "Como - Saronno - Milano";
-            case "RE8": return "Tirano - Lecco - Milano";
-            case "RE11": return "Mantova - Codogno - Milano";
-            case "RE13": return "Asti/Arquata - Pavia - Milano";
+            case "RE1": return "Laveno Mombello Lago - Cittiglio - Gemonio - Cocquio Trevisago - Gavirate - Barasso Comerio - Morosolo Casciago - Varese Casbeno - Varese Nord - Malnate - Tradate - Saronno - Milano Bovisa - Milano Domodossola - Milano Cadorna";
+            case "RE2": return "Milano Porta Garibaldi - Milano Villapizzone - Milano Centrale - Milano Lambrate - Pioltello Limito - Treviglio Ovest - Verdello Dalmine - Bergamo";
+            case "RE3": return "Brescia - Bornato Calino - Iseo - Sulzano - Sale Marasino - Marone Zone - Pisogne - Darfo Corna - Boario Terme - Breno - Capo Di Ponte - Cedegolo - Malonno - Edolo";
+            case "RE4": return "Domodossola - Verbania Pallanza - Stresa - Arona - Sesto Calende - Gallarate - Busto Arsizio - Rho Fiera Milano - Milano Centrale";
+            case "RE5": return "Porto Ceresio - Bisuschio Viggiù - Arcisate - Induno Olona - Varese - Gallarate - Busto Arsizio - Legnano - Rho Fiera Milano - Milano Porta Garibaldi";
+            case "RE6": return "Verona Porta Nuova - Peschiera del Garda - Desenzano del Garda - Brescia - Rovato - Chiari - Romano - Treviglio - Pioltello Limito - Milano Lambrate - Milano Centrale";
+            case "RE7": return "Como Lago - Como Borghi - Como Camerlata - Grandate Breccia - Lomazzo - Saronno - Milano Bovisa - Milano Domodossola - Milano Cadorna";
+            case "RE8": return "Milano Centrale - Monza - Lecco - Mandello del Lario - Varenna Esino - Bellano Tartavalle Terme - Colico - Morbegno - Sondrio - Tresenda Aprica Teglio - Tirano";
+            case "RE11": return "Mantova - Castellucchio - Marcaria - Bozzolo - Piadena - Cremona - Ponte D'Adda - Codogno - Lodi - Milano Rogoredo - Milano Lambrate - Milano Centrale";
+            case "RE13": return "Milano Centrale - Milano Lambrate - Milano Rogoredo - Pavia - Pizzale Lungavilla - Voghera - Tortona - Alessandria - Asti - Pozzolo Formigaro - Novi Ligure - Arquata Scrivia";
 
             case "MXP1": return "Gallarate - Malpensa T2 - Milano Centrale";
             case "MXP2": return "Malpensa T2 - Milano Cadorna";
