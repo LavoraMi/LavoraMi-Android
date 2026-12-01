@@ -80,8 +80,9 @@ public class RoutesMetadata {
             case "RE11": return "Mantova - Castellucchio - Marcaria - Bozzolo - Piadena - Cremona - Ponte D'Adda - Codogno - Lodi - Milano Rogoredo - Milano Lambrate - Milano Centrale";
             case "RE13": return "Milano Centrale - Milano Lambrate - Milano Rogoredo - Pavia - Pizzale Lungavilla - Voghera - Tortona - Alessandria - Asti - Pozzolo Formigaro - Novi Ligure - Arquata Scrivia";
 
-            case "MXP1": return "Gallarate - Malpensa T2 - Milano Centrale";
-            case "MXP2": return "Malpensa T2 - Milano Cadorna";
+            case "MXP1": return "Gallarate - Malpensa T2 - Malpensa T1 - Ferno Lonate Pozzolo - Busto arsizio - Castellanza - Rescaldina - Saronno - milano bovisa - milano porta garibladi - Milano Centrale";
+            case "MXP2": return "Malpensa T2 - Malpensa T1 - Busto Arsizio - Saronno - Milano Bovisa - Milano Domodossola - Milano Cadorna";
+            
             case "S10": return "Airolo / Biasca - Como";
             case "S20": return "Castione Arbedo - Locarno";
             case "S30": return "Bellinzona / Cadenazzo - Gallarate";
