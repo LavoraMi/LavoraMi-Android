@@ -69,7 +69,7 @@ public class InAppBrowserBottomSheet extends BottomSheetDialogFragment {
         "stavautolinee.it",
         "starmobility.it",
         "autoguidovie.it",
-        "patreon.com",
+        "ko-fi.com",
         "buymeacoffee.com",
         "comune.milano.it",
         "company.sbb.ch",

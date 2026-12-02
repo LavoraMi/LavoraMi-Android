@@ -77,7 +77,7 @@ public class SourcesDevelopment extends AppCompatActivity {
         btnInstagram.setOnClickListener(v -> ActivityUtils.openURL(this, "https://www.instagram.com/lavoramiapp/"));
         btnTikTok.setOnClickListener(v -> ActivityUtils.openURL(this, "https://www.tiktok.com/@lavoramiapp"));
         btnFacebook.setOnClickListener(v -> ActivityUtils.openURL(this, "https://www.facebook.com/profile.php?id=61593590085842"));
-        btnPatreon.setOnClickListener(v -> ActivityUtils.openURLWithTabBuilder(this, getSupportFragmentManager(), "https://www.patreon.com/cw/LavoraMi"));
+        btnPatreon.setOnClickListener(v -> ActivityUtils.openURLWithTabBuilder(this, getSupportFragmentManager(), "https://ko-fi.com/lavorami"));
         btnCofee.setOnClickListener(v -> ActivityUtils.openURLWithTabBuilder(this, getSupportFragmentManager(), "https://www.buymeacoffee.com/lavorami"));
         btnPrivacyPolicy.setOnClickListener(v -> ActivityUtils.openURLWithTabBuilder(this, getSupportFragmentManager(), "https://lavorami.it/privacypolicy"));
         btnTermsOfService.setOnClickListener(v -> ActivityUtils.openURLWithTabBuilder(this, getSupportFragmentManager(), "https://lavorami.it/termsofservice"));
