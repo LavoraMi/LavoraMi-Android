@@ -773,7 +773,8 @@ public class LinesActivity extends AppCompatActivity {
                 String capolineaText = LinesDetailActivity.getCapolinea(this, badgeText).toLowerCase();
                 String routeMetadata = RoutesMetadata.getRouteMetadata(this, badgeText).toLowerCase();
 
-                if (query.isEmpty() || badgeText.contains(query) || nameText.contains(query) || capolineaText.contains(query) || routeMetadata.contains(query)) {
+                if (query.isEmpty() || badgeText.contains(query) || nameText.contains(query) || capolineaText.contains(query)) //|| routeMetadata.contains(query)
+                {
                     row.setVisibility(View.VISIBLE);
                     trovatoAtLeastOne = true;
                 }
