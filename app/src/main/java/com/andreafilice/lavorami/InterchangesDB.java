@@ -85,7 +85,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Cadorna FN", new String[]{"M2", "NM2", "M1", "NM1", "S3", "S4", "R16", "R17", "R22", "R27", "RE1", "RE7", "MXP2", "1", "50", "96", "97", "z602", "z603", "z6C3", "N25", "N26"}, "lightrail", "Main", 13));
         interchanges.add(new InterchangeInfo("San Ambrogio", new String[]{"M2", "NM2", "M4", "NM4", "50", "96", "97"}, "tram.fill.tunnel", "Main", 14));
         interchanges.add(new InterchangeInfo("San Agostino", new String[]{"M2", "NM2", "NM4"}, "tram.fill.tunnel", "Main", 15));
-        interchanges.add(new InterchangeInfo("Porta Genova", new String[]{"M2", "NM2", "2", "3", "9", "10", "74", "N25", "N26"}, "building.columns.fill", "Main", 16));
+        interchanges.add(new InterchangeInfo("Porta Genova", new String[]{"M2", "NM2", "2", "9", "10", "74", "N25", "N26"}, "building.columns.fill", "Main", 16));
         interchanges.add(new InterchangeInfo("Romolo FS", new String[]{"M2", "NM2", "S9", "S19", "R31", "47", "90", "91", "71", "324", "325", "z553"}, "lightrail", "Main", 17));
         interchanges.add(new InterchangeInfo("Famagosta", new String[]{"M2", "NM2", "46", "59", "71", "74", "95", "98", "z501", "z509", "z510", "z515", "z516"}, "bus.fill", "Main", 18));
 
