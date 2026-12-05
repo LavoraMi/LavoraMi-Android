@@ -1811,7 +1811,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Piazzale Zavattari", new String[]{"90", "49", "91"}, "bus.fill", "Main", 1));
         interchanges.add(new InterchangeInfo("Viale Murillo Via Ricciarelli", new String[]{"90", "91"}, "bus.fill", "Main", 2));
         interchanges.add(new InterchangeInfo("Piazzale Brescia Ospedale San Luca", new String[]{"90", context.getString(R.string.ospedaleInterchange), "16", "91"}, "hospital", "Main", 3));
-        interchanges.add(new InterchangeInfo("Piazzale Brescia", new String[]{"90", "16", "91"}, "tram.fill", "Main", 4));
+        interchanges.add(new InterchangeInfo("Piazzale Brescia", new String[]{"90", "91"}, "tram.fill", "Main", 4));
         interchanges.add(new InterchangeInfo("Piazzale Ghirlandaio", new String[]{"90", "63", "80", "91"}, "bus.fill", "Main", 5));
         interchanges.add(new InterchangeInfo("Viale Bezzi Via Marostica", new String[]{"90", "91"}, "bus.fill", "Main", 6));
         interchanges.add(new InterchangeInfo("Piazzale Tripoli", new String[]{"90", "50", "67", "91"}, "bus.fill", "Main", 7));
