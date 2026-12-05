@@ -1379,7 +1379,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Niguarda (Ospedale)", new String[]{"4", context.getString(R.string.ospedaleInterchange), "5", "51", "83", "161", "166", "172"}, "hospital", "Main", 5));
         interchanges.add(new InterchangeInfo("Nizza", new String[]{"4", "51", "166"}, "tram.fill", "Main", 6));
         interchanges.add(new InterchangeInfo("Valassina", new String[]{"4"}, "tram.fill", "Main", 7));
-        interchanges.add(new InterchangeInfo("Maciachini M3", new String[]{"4", "M3", "NM3", "4", "70"}, "tram.fill.tunnel", "Main", 8));
+        interchanges.add(new InterchangeInfo("Maciachini M3", new String[]{"4", "M3", "NM3", "70"}, "tram.fill.tunnel", "Main", 8));
         interchanges.add(new InterchangeInfo("Via Farini Viale Stelvio", new String[]{"4", "2", "NM3", "70", "82", "90", "91", "92"}, "tram.fill", "Main", 9));
         interchanges.add(new InterchangeInfo("Via Farini Via Alserio", new String[]{"4", "2", "70"}, "tram.fill", "Main", 10));
         interchanges.add(new InterchangeInfo("Via Farini Via Valtellina", new String[]{"4", "2", "70"}, "tram.fill", "Main", 11));
