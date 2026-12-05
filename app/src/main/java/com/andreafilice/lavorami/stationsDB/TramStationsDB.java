@@ -4018,6 +4018,7 @@ public class TramStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.47689, 9.22558, "Main", "33"));
         stations.add(new MetroStation("NO_DRAW", 45.47685, 9.22552, "Main", "33"));
         stations.add(new MetroStation("NO_DRAW", 45.47682, 9.22544, "Main", "33"));
+        stations.add(new MetroStation("V.Le Romagna Via Pascoli", 45.475963, 9.223300, "Main", "33"));
         stations.add(new MetroStation("P.Za Carlo Erba", 45.47531, 9.22164, "Main", "33"));
         stations.add(new MetroStation("P.Za Ascoli", 45.47383, 9.21798, "Main", "33"));
         stations.add(new MetroStation("NO_DRAW", 45.47364, 9.21756, "Main", "33"));
