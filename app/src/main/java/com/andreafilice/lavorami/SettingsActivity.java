@@ -569,7 +569,7 @@ public class SettingsActivity extends AppCompatActivity {
                 DataManager.saveStringData(DataKeys.KEY_LINE_WIDGET, "");
                 DataManager.saveBoolData(DataKeys.KEY_HINT_SAVED_LINES_CLOSED, false);
                 DataManager.saveStringData(DataKeys.KEY_OPEN_LINK_TYPE, BrowserSelectedType.IN_APP.toString());
-                DataManager.saveBoolData(DataKeys.KEY_WRAPPED_OPENED, false);
+                DataManager.saveBoolData(DataKeys.KEY_WRAPPED_OPENED_26, false);
                 DataManager.saveBoolData(DataKeys.KEY_OPEN_WIDGET_IN_APP, true);
                 DataManager.saveBoolData(DataKeys.KEY_BUS_TUTORIAL_SHOWN, false);
                 DataManager.saveBoolData(DataKeys.KEY_TRAM_TUTORIAL_SHOWN, false);
@@ -590,7 +590,7 @@ public class SettingsActivity extends AppCompatActivity {
     public void loadWrapped(){
         MaterialCardView wrappedBanner = findViewById(R.id.wrappedBanner);
 
-        wrappedBanner.setVisibility((DataManager.getBoolData(DataKeys.KEY_WRAPPED_OPENED, false) && MainActivity.isWrappedEnabled) ? View.VISIBLE : View.GONE);
+        wrappedBanner.setVisibility((DataManager.getBoolData(DataKeys.KEY_WRAPPED_OPENED_26, false) && MainActivity.isWrappedEnabled) ? View.VISIBLE : View.GONE);
 
         wrappedBanner.setOnClickListener(v -> {
             ActivityUtils.triggerFeedback(this);
