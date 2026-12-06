@@ -27,7 +27,7 @@ android {
         minSdk = 26
         targetSdk = 37
         versionCode = 80
-        versionName = "2.13.0"
+        versionName = "2.12.1"
         var buildNumber = "06122026"
 
         resValue("string", "app_version", versionName ?: "1.0.0")
