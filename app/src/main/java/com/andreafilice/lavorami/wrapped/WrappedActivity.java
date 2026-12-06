@@ -7,6 +7,20 @@ import android.view.ViewTreeObserver;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 
+import android.content.ClipData;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Handler;
+import android.os.Looper;
+import android.widget.ImageButton;
+import android.widget.Toast;
+import androidx.core.content.FileProvider;
+import androidx.lifecycle.ViewModelProvider;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.viewpager2.widget.ViewPager2;
 
@@ -17,6 +31,18 @@ import java.util.List;
 
 public class WrappedActivity extends AppCompatActivity implements StoryFragment.OnVideoReadyListener {
     private static final int TOTAL_STORIES = 8;
+    private static final long END_BUTTONS_DELAY_MS = 5000;
+
+    private WrappedViewModel viewModel;
+    private ImageButton btnMute;
+    private View endButtons;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private final Runnable showEndButtons = () -> {
+        endButtons.setAlpha(0f);
+        endButtons.setVisibility(View.VISIBLE);
+        endButtons.animate().alpha(1f).setDuration(600).start();
+    };
+
     private ViewPager2 viewPager;
     private LinearLayout progressContainer;
     private final List<View> progressFills = new ArrayList<>();
@@ -31,6 +57,11 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
         viewPager = findViewById(R.id.storiesViewPager);
         progressContainer = findViewById(R.id.progressContainer);
 
+        viewModel = new ViewModelProvider(this).get(WrappedViewModel.class);
+        btnMute = findViewById(R.id.btnMute);
+        endButtons = findViewById(R.id.endButtons);
+
+        setupButtons();
         setupViewPager();
         setupProgressBars();
         setupTapZones();
@@ -89,6 +120,7 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
 
         currentIndex = position;
         startStoryForPosition(position);
+        scheduleEndButtons(position);
     }
 
     private void startStoryForPosition(int position) {
@@ -145,5 +177,51 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
         }
 
         viewPager.setCurrentItem(index, true);
+    }
+
+    private void setupButtons() {
+        btnMute.setOnClickListener(v -> viewModel.toggleMuted());
+        viewModel.isMuted().observe(this, muted -> btnMute.setImageResource(muted ? R.drawable.ic_volume_off : R.drawable.ic_volume_up));
+
+        findViewById(R.id.btnClose).setOnClickListener(v -> finish());
+        findViewById(R.id.btnCloseEnd).setOnClickListener(v -> finish());
+        findViewById(R.id.btnShare).setOnClickListener(v -> shareImage());
+    }
+
+    private void scheduleEndButtons(int position) {
+        handler.removeCallbacks(showEndButtons);
+        endButtons.animate().cancel();
+        endButtons.setAlpha(0f);
+        endButtons.setVisibility(View.INVISIBLE);
+
+        if (position == TOTAL_STORIES - 1) handler.postDelayed(showEndButtons, END_BUTTONS_DELAY_MS);
+    }
+
+    private void shareImage() {
+        try {
+            File dir = new File(getCacheDir(), "shared");
+            if (!dir.exists()) dir.mkdirs();
+            File file = new File(dir, "Share_Image.png");
+
+            try (InputStream in = getResources().openRawResource(R.raw.share_image);
+                 FileOutputStream out = new FileOutputStream(file)) {
+                byte[] buffer = new byte[8192];
+                int read;
+                while ((read = in.read(buffer)) > 0) out.write(buffer, 0, read);
+            }
+
+            Uri uri = FileProvider.getUriForFile(this, getPackageName() + ".fileprovider", file);
+
+            Intent intent = new Intent(Intent.ACTION_SEND);
+            intent.setType("image/png");
+            intent.putExtra(Intent.EXTRA_STREAM, uri);
+            intent.setClipData(ClipData.newRawUri("", uri));
+            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+
+            startActivity(Intent.createChooser(intent, "Condividi"));
+        }
+        catch (IOException e) {
+            Toast.makeText(this, getString(R.string.unknownErrorToast), Toast.LENGTH_SHORT).show();
+        }
     }
 }

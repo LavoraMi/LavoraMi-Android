@@ -15,11 +15,14 @@ import androidx.media3.common.MediaItem;
 import androidx.media3.common.Player;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.ui.PlayerView;
+import androidx.lifecycle.ViewModelProvider;
 
 import com.andreafilice.lavorami.R;
 
 public class StoryFragment extends Fragment {
     private static final String ARG_VIDEO_RES = "video_res";
+    private static final String ARG_LOOPS = "loops";
+
     private ExoPlayer player;
     private PlayerView playerView;
 
@@ -49,11 +52,14 @@ public class StoryFragment extends Fragment {
 
     private OnVideoReadyListener listener;
 
-    public static StoryFragment newInstance(int videoResId) {
+    public static StoryFragment newInstance(int videoResId, boolean loops) {
         StoryFragment fragment = new StoryFragment();
         Bundle args = new Bundle();
+
         args.putInt(ARG_VIDEO_RES, videoResId);
+        args.putBoolean(ARG_LOOPS, loops);
         fragment.setArguments(args);
+
         return fragment;
     }
 
@@ -78,6 +84,14 @@ public class StoryFragment extends Fragment {
         playerView = view.findViewById(R.id.playerView);
         player = new ExoPlayer.Builder(requireContext()).build();
         playerView.setPlayer(player);
+
+        boolean loops = getArguments() != null && getArguments().getBoolean(ARG_LOOPS, false);
+        player.setRepeatMode(loops ? Player.REPEAT_MODE_ONE : Player.REPEAT_MODE_OFF);
+
+        WrappedViewModel viewModel = new ViewModelProvider(requireActivity()).get(WrappedViewModel.class);
+        viewModel.isMuted().observe(getViewLifecycleOwner(), muted -> {
+            if (player != null) player.setVolume(muted ? 0f : 1f);
+        });
 
         int videoResId = getArguments() != null ? getArguments().getInt(ARG_VIDEO_RES) : 0;
         Uri videoUri = Uri.parse("android.resource://" + requireContext().getPackageName() + "/" + videoResId);

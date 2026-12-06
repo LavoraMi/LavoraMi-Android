@@ -19,11 +19,12 @@ public class StoriesPagerAdapter extends FragmentStateAdapter {
     @NonNull
     @Override
     public Fragment createFragment(int position) {
-        return StoryFragment.newInstance(id_storie[position]);
+        return StoryFragment.newInstance(id_storie[position], position == totalStories - 1);
     }
 
     @Override
     public int getItemCount() {
         return totalStories;
     }
+
 }
