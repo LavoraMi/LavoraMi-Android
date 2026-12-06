@@ -461,7 +461,7 @@
     <string name="usernameCharacterLimits">The Username must contain at least 3 characters.</string>
     <string name="rewatchWrappedTitle">Rewatch Wrapped</string>
     <string name="rewatchWrappedDeps">From now on, you’ll find Wrapped under the \"Account\" section in the settings.</string>
-    <string name="wrappedBannerText">DISCOVER THIS MONTH’S WRAPPED</string>
+    <string name="wrappedBannerText">DISCOVER THE 2026 WRAPPED</string>
     <string name="diNETChip">by NET</string>
     <string name="loadingIntechanges">Interchanges loading...</string>
     <string name="ospedaleInterchange">Hospital</string>
@@ -523,4 +523,5 @@
     <string name="orariModificatiTitle">MODIFIED TIMETABLES</string>
     <string name="orariModificatiDeps">%s, which operates this route, has announced a period during which, due to public holidays or roadworks along the route, services may be subject to timetable changes or may be cancelled.</string>
     <string name="lineaCircolare">Circular</string>
+    <string name="condividiKey">Share</string>
 </resources>

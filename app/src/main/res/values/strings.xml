@@ -459,7 +459,7 @@
     <string name="usernameCharacterLimits">Il Nome Utente non può contenere meno di 3 caratteri.</string>
     <string name="rewatchWrappedTitle">Riguarda il Wrapped</string>
     <string name="rewatchWrappedDeps">D\'ora in poi, troverai il Wrapped sotto la sezione \"Account\" nelle impostazioni</string>
-    <string name="wrappedBannerText">SCOPRI IL WRAPPED DI QUESTO MESE</string>
+    <string name="wrappedBannerText">SCOPRI IL WRAPPED 2026</string>
     <string name="diNETChip">di NET</string>
     <string name="loadingIntechanges">Interscambi in caricamento...</string>
     <string name="ospedaleInterchange">Ospedale</string>
@@ -522,4 +522,5 @@
     <string name="orariModificatiTitle">ORARI MODIFICATI</string>
     <string name="orariModificatiDeps">%s, che gestisce questa linea, ha dichiarato un periodo dove, per festività o cantieri sul tragitto, le corse subiscono variazioni di orario oppure sono soppresse.</string>
     <string name="lineaCircolare">Circolare</string>
+    <string name="condividiKey">Condividi</string>
 </resources>

@@ -90,7 +90,7 @@
             android:focusable="true"
             android:paddingHorizontal="28dp"
             android:paddingVertical="14dp"
-            android:text="Chiudi"
+            android:text="@string/closePopUp"
             android:textColor="@android:color/black"
             android:textSize="16sp"
             android:textStyle="bold" />
@@ -106,7 +106,7 @@
             android:focusable="true"
             android:paddingHorizontal="28dp"
             android:paddingVertical="14dp"
-            android:text="Condividi"
+            android:text="@string/condividiKey"
             android:textColor="@android:color/white"
             android:textSize="16sp"
             android:textStyle="bold" />
