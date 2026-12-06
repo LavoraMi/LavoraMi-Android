@@ -2285,7 +2285,7 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "Z313": return "Gessate M2 - Paderno D'Adda FS";
             case "Z314": return "Gessate M2 - Monza FS";
             case "Z315": return "Gorgonzola M2 - Vimercate";
-            case "Z317": return "Vimercate - Arcore FS - Correzzana";
+            case "Z317": return "Vimercate, Arcore FS - Correzzana";
             case "Z318": return "Vimercate - Carnate - Usmate";
             case "Z319": return "Arcore FS - Vimercate - Carnate FS";
             case "Z321": return "Monza FS - Vimercate - Porto d’Adda";
