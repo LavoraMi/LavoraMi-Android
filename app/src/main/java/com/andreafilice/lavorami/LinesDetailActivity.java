@@ -2274,7 +2274,7 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "Z647": return "Cornaredo - Castano Primo";
             case "Z649": return "Busto Garolfo - Molino Dorino M1";
 
-            case "Z301": return "Milano Lampugnano M1 - Sesto FS M1 - Bergamo";
+            case "Z301": return "Milano Lampugnano M1 / Sesto FS M1 - Bergamo";
             case "Z304": return "Cologno Nord M2 - Brugherio";
             case "Z305": return "Cologno Nord M2 - Carugate - Villa Fiorita M2";
             case "Z307": return "Cologno Nord M2 - Vimercate";
