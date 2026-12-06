@@ -1,14 +1,12 @@
 package com.andreafilice.lavorami.wrapped;
 
-import android.animation.ValueAnimator;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewTreeObserver;
-import android.widget.LinearLayout;
 import android.widget.FrameLayout;
+import android.widget.LinearLayout;
 
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.viewpager2.widget.ViewPager2;
 
@@ -18,13 +16,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class WrappedActivity extends AppCompatActivity implements StoryFragment.OnVideoReadyListener {
-    private static final int TOTAL_STORIES = 5;
+    private static final int TOTAL_STORIES = 8;
     private ViewPager2 viewPager;
     private LinearLayout progressContainer;
     private final List<View> progressFills = new ArrayList<>();
-    private ValueAnimator currentAnimator;
     private int currentIndex = 0;
-    private int waitingForVideoDurationIndex = -1;
     private boolean isFirstPageSelection = true;
 
     @Override
@@ -50,10 +46,9 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
         viewPager.registerOnPageChangeCallback(new ViewPager2.OnPageChangeCallback() {
             @Override
             public void onPageSelected(int position) {
-            super.onPageSelected(position);
+                super.onPageSelected(position);
 
                 if (isFirstPageSelection) {
-                    // La storia 0 è già stata avviata da onCreate(); ignora
                     isFirstPageSelection = false;
                     if (position == currentIndex) return;
                 }
@@ -81,76 +76,42 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
     private void onStoryChanged(int position) {
         boolean movingForward = position > currentIndex;
 
-        for (int i = 0; i < position; i++) {setFillWidthInstant(progressFills.get(i), 1f);}
-        for (int i = position + 1; i < TOTAL_STORIES; i++) {setFillWidthInstant(progressFills.get(i), 0f);}
-
-        if (currentAnimator != null) {
-            currentAnimator.cancel();
-            currentAnimator = null;
+        for (int i = 0; i < position; i++) {
+            setFillWidthInstant(progressFills.get(i), 1f);
         }
-        if (currentIndex >= 0 && currentIndex < TOTAL_STORIES && currentIndex != position) setFillWidthInstant(progressFills.get(currentIndex), movingForward ? 1f : 0f);
-        waitingForVideoDurationIndex = -1;
+        for (int j = position + 1; j < TOTAL_STORIES; j++) {
+            setFillWidthInstant(progressFills.get(j), 0f);
+        }
+
+        if (currentIndex >= 0 && currentIndex < TOTAL_STORIES && currentIndex != position) {
+            setFillWidthInstant(progressFills.get(currentIndex), movingForward ? 1f : 0f);
+        }
 
         currentIndex = position;
         startStoryForPosition(position);
     }
 
-    /**
-     * Tutte le storie sono video: aspettiamo sempre la callback con la durata
-     * reale prima di avviare il timer della progress bar.
-     */
     private void startStoryForPosition(int position) {
-        waitingForVideoDurationIndex = position;
         setFillWidthInstant(progressFills.get(position), 0f);
     }
 
     @Override
-    public void onVideoDurationReady(int durationMs) {
-        if (waitingForVideoDurationIndex == currentIndex) {
-            waitingForVideoDurationIndex = -1;
-            startStoryTimer(currentIndex, durationMs);
+    public void onVideoProgress(long positionMs, long durationMs) {
+        if (durationMs > 0 && currentIndex >= 0 && currentIndex < TOTAL_STORIES) {
+            float fraction = (float) positionMs / (float) durationMs;
+            fraction = Math.min(1f, Math.max(0f, fraction));
+            setFillWidthDirect(progressFills.get(currentIndex), fraction);
         }
     }
 
-    private void startStoryTimer(int position, int durationMs) {
-        if (currentAnimator != null) {
-            currentAnimator.cancel();
-            currentAnimator = null;
-        }
-
-        View fill = progressFills.get(position);
-        setFillWidthInstant(fill, 0f);
-
-        ValueAnimator animator = ValueAnimator.ofFloat(0f, 1f);
-        animator.setDuration(durationMs);
-        animator.addUpdateListener(animation -> {
-            float value = (float) animation.getAnimatedValue();
-            setFillWidthDirect(fill, value);
-        });
-
-        animator.addListener(new android.animation.AnimatorListenerAdapter() {
-            @Override
-            public void onAnimationEnd(@NonNull android.animation.Animator animation) {
-                if (currentAnimator != animation) return;
-                currentAnimator = null;
-
-                int nextIndex = position + 1;
-                if (nextIndex < TOTAL_STORIES) goToStory(nextIndex);
-                else finish();
-            }
-
-            @Override
-            public void onAnimationCancel(@NonNull android.animation.Animator animation) {
-                if (currentAnimator == animation) currentAnimator = null;
-            }
-        });
-
-        currentAnimator = animator;
-        animator.start();
+    @Override
+    public void onVideoCompleted() {
+        goToStory(currentIndex + 1);
     }
 
     private void setFillWidthInstant(View fill, float fraction) {
         View parent = (View) fill.getParent();
+
         if (parent.getWidth() > 0) applyFillWidth(fill, parent.getWidth(), fraction);
         else {
             parent.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() {
@@ -184,14 +145,5 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
         }
 
         viewPager.setCurrentItem(index, true);
-    }
-
-    @Override
-    protected void onDestroy() {
-        super.onDestroy();
-        if (currentAnimator != null) {
-            currentAnimator.cancel();
-            currentAnimator = null;
-        }
     }
 }

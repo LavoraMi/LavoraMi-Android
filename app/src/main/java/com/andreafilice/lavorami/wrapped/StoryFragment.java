@@ -2,6 +2,8 @@ package com.andreafilice.lavorami.wrapped;
 
 import android.net.Uri;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -20,10 +22,29 @@ public class StoryFragment extends Fragment {
     private static final String ARG_VIDEO_RES = "video_res";
     private ExoPlayer player;
     private PlayerView playerView;
-    private boolean durationReported = false;
+
+    private final Handler progressHandler = new Handler(Looper.getMainLooper());
+    private final Runnable progressRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (player != null && listener != null && isResumed()) {
+                long duration = player.getDuration();
+                long position = player.getCurrentPosition();
+
+                if (duration > 0) {
+                    long clampedPos = Math.min(Math.max(0L, position), duration);
+                    listener.onVideoProgress(clampedPos, duration);
+                }
+
+                if (player.isPlaying() || player.getPlaybackState() == Player.STATE_BUFFERING)
+                    progressHandler.postDelayed(this, 50L);
+            }
+        }
+    };
 
     public interface OnVideoReadyListener {
-        void onVideoDurationReady(int durationMs);
+        void onVideoProgress(long positionMs, long durationMs);
+        void onVideoCompleted();
     }
 
     private OnVideoReadyListener listener;
@@ -39,7 +60,9 @@ public class StoryFragment extends Fragment {
     @Override
     public void onAttach(@NonNull android.content.Context context) {
         super.onAttach(context);
-        if (context instanceof OnVideoReadyListener) listener = (OnVideoReadyListener) context;
+        if (context instanceof OnVideoReadyListener) {
+            listener = (OnVideoReadyListener) context;
+        }
     }
 
     @Nullable
@@ -66,12 +89,34 @@ public class StoryFragment extends Fragment {
         player.addListener(new Player.Listener() {
             @Override
             public void onPlaybackStateChanged(int state) {
-            if (state == Player.STATE_READY && !durationReported) {
-                durationReported = true;
-                reportDurationIfResumed();
+                if (state == Player.STATE_READY && isResumed()) {
+                    startProgressUpdates();
+                }
+                else if (state == Player.STATE_ENDED && isResumed()) {
+                    stopProgressUpdates();
+                    
+                    if (listener != null) {
+                        listener.onVideoCompleted();
+                    }
+                }
             }
+
+            @Override
+            public void onIsPlayingChanged(boolean isPlaying) {
+                if (isPlaying && isResumed()) {
+                    startProgressUpdates();
+                }
             }
         });
+    }
+
+    private void startProgressUpdates() {
+        progressHandler.removeCallbacks(progressRunnable);
+        progressHandler.post(progressRunnable);
+    }
+
+    private void stopProgressUpdates() {
+        progressHandler.removeCallbacks(progressRunnable);
     }
 
     @Override
@@ -81,26 +126,22 @@ public class StoryFragment extends Fragment {
 
         player.seekTo(0);
         player.setPlayWhenReady(true);
-
-        if (durationReported) reportDurationIfResumed();
-    }
-
-    private void reportDurationIfResumed() {
-        if (player == null || listener == null) return;
-        long durationMs = player.getDuration();
-
-        if (durationMs > 0) listener.onVideoDurationReady((int) durationMs);
+        startProgressUpdates();
     }
 
     @Override
     public void onPause() {
         super.onPause();
-        if (player != null) player.pause();
+        stopProgressUpdates();
+        if (player != null) {
+            player.pause();
+        }
     }
 
     @Override
     public void onDestroyView() {
         super.onDestroyView();
+        stopProgressUpdates();
         if (player != null) {
             player.release();
             player = null;
