@@ -1140,7 +1140,7 @@ public class MainActivity extends AppCompatActivity {
     private void loadWrapped(VariablesDescriptor variablesDescriptor) {
         MaterialCardView wrappedBanner = findViewById(R.id.wrappedBanner);
 
-        isWrappedEnabled = variablesDescriptor.isWrappedEnabledDebug();
+        isWrappedEnabled = variablesDescriptor.isWrappedEnabled();
         wrappedBanner.setVisibility(isWrappedEnabled && !DataManager.getBoolData(DataKeys.KEY_WRAPPED_OPENED_26, false) ? (hasCompletedSetup ? View.VISIBLE : View.GONE) : View.GONE);
 
         wrappedBanner.setOnClickListener(v -> {
