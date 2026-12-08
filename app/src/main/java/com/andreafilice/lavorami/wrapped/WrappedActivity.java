@@ -176,7 +176,7 @@ public class WrappedActivity extends AppCompatActivity implements StoryFragment.
             return;
         }
 
-        viewPager.setCurrentItem(index, true);
+        viewPager.setCurrentItem(index, false);
     }
 
     private void setupButtons() {

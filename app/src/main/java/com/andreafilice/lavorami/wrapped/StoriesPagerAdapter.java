@@ -26,5 +26,4 @@ public class StoriesPagerAdapter extends FragmentStateAdapter {
     public int getItemCount() {
         return totalStories;
     }
-
 }
