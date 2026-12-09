@@ -2379,9 +2379,6 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "H": return "10 min";
             case "S10": return String.format("1 %s - 45 min", getString(R.string.hourPrefix));
             case "S30": return String.format("2 %s", getString(R.string.hoursPrefix));
-            case "RE80":
-            case "S7":
-                return String.format("30 min - 1 %s", getString(R.string.hourPrefix));
             case "S1":
             case "S2":
             case "S3":
@@ -2413,6 +2410,7 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "R33":
             case "R34":
                 return String.format("1 %s", getString(R.string.hourPrefix));
+            case "S7":
             case "RE1":
             case "RE8":
             case "R1":
@@ -2424,6 +2422,7 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "R27":
             case "R31":
             case "R38":
+            case "RE80":
                 return String.format("1 %s - 30 min", getString(R.string.hourPrefix));
             case "R15":
             case "RE2":
