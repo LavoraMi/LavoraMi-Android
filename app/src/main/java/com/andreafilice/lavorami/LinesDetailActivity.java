@@ -2166,7 +2166,7 @@ public class LinesDetailActivity extends AppCompatActivity {
             case "S9": return "Saronno - Albairate Vermezzo";
             case "S11": return "Rho - Como S. Giovanni";
             case "S12": return "Melegnano - Cormano Cusano Milanino";
-            case "S13": return "Garbagnate Milanese - Pavia";
+            case "S13": return "Milano Bovisa - Pavia";
             case "S19": return "Albairate Vermezzo - Milano Rogoredo";
             case "S31": return "Brescia - Iseo";
 
