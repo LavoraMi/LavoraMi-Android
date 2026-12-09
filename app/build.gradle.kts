@@ -28,7 +28,7 @@ android {
         targetSdk = 37
         versionCode = 82
         versionName = "2.13.0"
-        var buildNumber = "08122026"
+        var buildNumber = "09122026"
 
         resValue("string", "app_version", versionName ?: "1.0.0")
         resValue("string", "appVersionFull", ("$versionName ($buildNumber)"))
