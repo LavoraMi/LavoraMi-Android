@@ -765,13 +765,13 @@ public class InterchangesDB {
 
         /// Regionale R11
         interchanges.add(new InterchangeInfo("Colico", new String[]{"R11", "R13", "RE8"}, "lightrail", "Main", 0));
-        interchanges.add(new InterchangeInfo("Dubino", new String[]{"R11", "R13"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("Verceia", new String[]{"R11", "R13"}, "lightrail", "Main", 2));
-        interchanges.add(new InterchangeInfo("Novate Mezzola", new String[]{"R11", "R13"}, "lightrail", "Main", 3));
+        interchanges.add(new InterchangeInfo("Dubino", new String[]{"R11"}, "lightrail", "Main", 1));
+        interchanges.add(new InterchangeInfo("Verceia", new String[]{"R11"}, "lightrail", "Main", 2));
+        interchanges.add(new InterchangeInfo("Novate Mezzola", new String[]{"R11"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Samolaco", new String[]{"R11"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("San Cassiano Valchiavenna", new String[]{"R11"}, "lightrail", "Main", 5));
         interchanges.add(new InterchangeInfo("Prata Camportaccio", new String[]{"R11"}, "lightrail", "Main", 6));
-        interchanges.add(new InterchangeInfo("Chiavenna", new String[]{"R11", "R13"}, "lightrail", "Main", 7));
+        interchanges.add(new InterchangeInfo("Chiavenna", new String[]{"R11"}, "lightrail", "Main", 7));
 
         /// Regionale R12
         interchanges.add(new InterchangeInfo("Tirano", new String[]{"R12", "RE8"}, "lightrail", "Main", 0));
