@@ -1009,7 +1009,7 @@ public class SuburbanStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.74341, 9.27771, "Main", "S7"));
         stations.add(new MetroStation("NO_DRAW", 45.74409, 9.27801, "Main", "S7"));
         stations.add(new MetroStation("NO_DRAW", 45.74469, 9.27859, "Main", "S7"));
-        stations.add(new MetroStation("Cassano Nibionno Bulciago", 45.74621, 9.27996, "Main", "S7"));
+        stations.add(new MetroStation("Cassago Nibionno Bulciago", 45.74621, 9.27996, "Main", "S7"));
         stations.add(new MetroStation("NO_DRAW", 45.74773, 9.28099, "Main", "S7"));
         stations.add(new MetroStation("NO_DRAW", 45.7485, 9.28162, "Main", "S7"));
         stations.add(new MetroStation("NO_DRAW", 45.74909, 9.2821, "Main", "S7"));

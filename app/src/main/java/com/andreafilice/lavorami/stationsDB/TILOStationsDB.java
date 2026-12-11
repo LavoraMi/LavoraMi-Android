@@ -2028,7 +2028,7 @@ public class TILOStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.95963, 8.68154, "Main", "S30"));
         stations.add(new MetroStation("NO_DRAW", 45.95937, 8.68049, "Main", "S30"));
         stations.add(new MetroStation("NO_DRAW", 45.95887, 8.67771, "Main", "S30"));
-        stations.add(new MetroStation("Porto Valtraglia", 45.95836, 8.67402, "Main", "S30"));
+        stations.add(new MetroStation("Porto Valtravaglia", 45.95836, 8.67402, "Main", "S30"));
         stations.add(new MetroStation("NO_DRAW", 45.95783, 8.67183, "Main", "S30"));
         stations.add(new MetroStation("NO_DRAW", 45.95766, 8.67123, "Main", "S30"));
         stations.add(new MetroStation("NO_DRAW", 45.95741, 8.6705, "Main", "S30"));
