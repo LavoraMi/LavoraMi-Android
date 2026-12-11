@@ -1469,11 +1469,11 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Viale Bligny", new String[]{"9"}, "tram.fill", "Main", 18));
         interchanges.add(new InterchangeInfo("Via Bocconi", new String[]{"9", "NM4", "N25", "N26"}, "tram.fill", "Main", 19));
         interchanges.add(new InterchangeInfo("Porta Lodovica", new String[]{"9", "15", "NM4", "59", "71", "79", "N25", "N26"}, "tram.fill", "Main", 20));
-        interchanges.add(new InterchangeInfo("Viale Col Di Lana", new String[]{"9", "71", "NM4", "N15", "N25", "N26"}, "tram.fill", "Main", 20));
-        interchanges.add(new InterchangeInfo("Piazza XXIV Maggio", new String[]{"9", "3", "10", "NM4", "71", "N15", "N25", "N26"}, "tram.fill", "Main", 21));
-        interchanges.add(new InterchangeInfo("Via Vigevano Viale Gorizia", new String[]{"9", "10", "NM4", "N25", "N26"}, "tram.fill", "Main", 22));
-        interchanges.add(new InterchangeInfo("Piazzale Cantore", new String[]{"9", "2", "10", "14", "NM2", "NM4", "74", "164", "N25", "N26"}, "tram.fill", "Main", 23));
-        interchanges.add(new InterchangeInfo("Porta Genova M2", new String[]{"9", "M2", "NM2", "2", "10", "NM4", "74", "164", "N25", "N26"}, "tram.fill.tunnel", "Main", 24));
+        interchanges.add(new InterchangeInfo("Viale Col Di Lana", new String[]{"9", "71", "NM4", "N15", "N25", "N26"}, "tram.fill", "Main", 21));
+        interchanges.add(new InterchangeInfo("Piazza XXIV Maggio", new String[]{"9", "3", "10", "NM4", "71", "N15", "N25", "N26"}, "tram.fill", "Main", 22));
+        interchanges.add(new InterchangeInfo("Via Vigevano Viale Gorizia", new String[]{"9", "10", "NM4", "N25", "N26"}, "tram.fill", "Main", 23));
+        interchanges.add(new InterchangeInfo("Piazzale Cantore", new String[]{"9", "2", "10", "14", "NM2", "NM4", "74", "164", "N25", "N26"}, "tram.fill", "Main", 24));
+        interchanges.add(new InterchangeInfo("Porta Genova M2", new String[]{"9", "M2", "NM2", "2", "10", "NM4", "74", "164", "N25", "N26"}, "tram.fill.tunnel", "Main", 25));
 
         /// Tram 10
         interchanges.add(new InterchangeInfo("Piazza XXIV Maggio", new String[]{"10", "3", "9", "NM4", "71", "N15", "N25", "N26"}, "tram.fill", "Main", 0));
