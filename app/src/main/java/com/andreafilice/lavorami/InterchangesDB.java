@@ -1006,7 +1006,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("San Martino Cava", new String[]{"R33", "R34"}, "lightrail", "Main", 1));
         interchanges.add(new InterchangeInfo("Bressana Bottarone", new String[]{"R33", "R34"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Pizzale Lungavilla", new String[]{"R33", "RE13"}, "lightrail", "Main", 3));
-        interchanges.add(new InterchangeInfo("Voghera", new String[]{"R33", "R34", "R41", "RE13", "REG", "RV"}, "lightrail", "Main", 4));
+        interchanges.add(new InterchangeInfo("Voghera", new String[]{"R33", "R41", "RE13", "REG", "RV"}, "lightrail", "Main", 4));
 
         /// Regionale R34
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"R34", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 0));
@@ -1101,7 +1101,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Mantova", new String[]{"R40", "RE11", "REG", "RV"}, "lightrail", "Main", 10));
 
         /// Regionale R41
-        interchanges.add(new InterchangeInfo("Voghera", new String[]{"R41", "R33", "R34", "RE13", "REG", "RV"}, "lightrail", "Main", 0));
+        interchanges.add(new InterchangeInfo("Voghera", new String[]{"R41", "R33", "RE13", "REG", "RV"}, "lightrail", "Main", 0));
         interchanges.add(new InterchangeInfo("Casteggio", new String[]{"R41"}, "lightrail", "Main", 1));
         interchanges.add(new InterchangeInfo("San Giuletta", new String[]{"R41"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Broni", new String[]{"R41", "R34"}, "lightrail", "Main", 3));
@@ -1241,7 +1241,7 @@ public class InterchangesDB {
 
         /// RegioExpress RE13
         interchanges.add(new InterchangeInfo("Tortona", new String[]{"RE13", "REG", "RV"}, "lightrail", "Main", 0));
-        interchanges.add(new InterchangeInfo("Voghera", new String[]{"RE13", "R33", "R34", "R41", "REG", "RV"}, "lightrail", "Main", 1));
+        interchanges.add(new InterchangeInfo("Voghera", new String[]{"RE13", "R33", "R41", "REG", "RV"}, "lightrail", "Main", 1));
         interchanges.add(new InterchangeInfo("Pizzale Lungavilla", new String[]{"RE13", "R33"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Pavia", new String[]{"RE13", "S13", "R33", "R34", "R35", "R36", "R37", "RV"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Milano Rogoredo", new String[]{"RE13", "S1", "S2", "S9", "S12", "S13", "S19", "R31", "R34", "R38", "RE8", "RE11", "M3", "NM3", "77", "88", "95", "140"}, "lightrail", "Main", 4));
