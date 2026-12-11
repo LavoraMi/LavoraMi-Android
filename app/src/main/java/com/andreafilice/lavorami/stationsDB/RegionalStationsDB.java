@@ -3104,7 +3104,7 @@ public class RegionalStationsDB {
         stations.add(new MetroStation("NO_DRAW", 46.16159, 9.79071, "Main", "R13"));
         stations.add(new MetroStation("NO_DRAW", 46.16158, 9.79162, "Main", "R13"));
         stations.add(new MetroStation("NO_DRAW", 46.16164, 9.80531, "Main", "R13"));
-        stations.add(new MetroStation("Castione Andeveno", 46.16153, 9.80806, "Main", "R13"));
+        stations.add(new MetroStation("Castione Andevenno", 46.16153, 9.80806, "Main", "R13"));
         stations.add(new MetroStation("NO_DRAW", 46.16167, 9.81261, "Main", "R13"));
         stations.add(new MetroStation("NO_DRAW", 46.16173, 9.82933, "Main", "R13"));
         stations.add(new MetroStation("NO_DRAW", 46.16174, 9.83392, "Main", "R13"));
@@ -3792,7 +3792,7 @@ public class RegionalStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.71301, 9.04027, "Main", "R17"));
         stations.add(new MetroStation("NO_DRAW", 45.71228, 9.04041, "Main", "R17"));
         stations.add(new MetroStation("NO_DRAW", 45.7118, 9.04037, "Main", "R17"));
-        stations.add(new MetroStation("Calsino Al Piano", 45.71114, 9.0401, "Main", "R17"));
+        stations.add(new MetroStation("Caslino Al Piano", 45.71114, 9.0401, "Main", "R17"));
         stations.add(new MetroStation("NO_DRAW", 45.7106, 9.04009, "Main", "R17"));
         stations.add(new MetroStation("NO_DRAW", 45.71004, 9.0398, "Main", "R17"));
         stations.add(new MetroStation("NO_DRAW", 45.70954, 9.03939, "Main", "R17"));
@@ -4402,7 +4402,7 @@ public class RegionalStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.95963, 8.68154, "Main", "R21"));
         stations.add(new MetroStation("NO_DRAW", 45.95937, 8.68049, "Main", "R21"));
         stations.add(new MetroStation("NO_DRAW", 45.95887, 8.67771, "Main", "R21"));
-        stations.add(new MetroStation("Porto Valtraglia", 45.95836, 8.67402, "Main", "R21"));
+        stations.add(new MetroStation("Porto Valtravaglia", 45.95836, 8.67402, "Main", "R21"));
         stations.add(new MetroStation("NO_DRAW", 45.95783, 8.67183, "Main", "R21"));
         stations.add(new MetroStation("NO_DRAW", 45.95766, 8.67123, "Main", "R21"));
         stations.add(new MetroStation("NO_DRAW", 45.95741, 8.6705, "Main", "R21"));
@@ -5010,7 +5010,7 @@ public class RegionalStationsDB {
         stations.add(new MetroStation("NO_DRAW", 45.75977, 8.88999, "Main", "R22"));
         stations.add(new MetroStation("NO_DRAW", 45.75902, 8.89012, "Main", "R22"));
         stations.add(new MetroStation("NO_DRAW", 45.7586, 8.89016, "Main", "R22"));
-        stations.add(new MetroStation("Venegono Superiore - Castiglione", 45.75819, 8.8904, "Main", "R22"));
+        stations.add(new MetroStation("Venegono Superiore - Castiglione Olona", 45.75819, 8.8904, "Main", "R22"));
         stations.add(new MetroStation("NO_DRAW", 45.75762, 8.89035, "Main", "R22"));
         stations.add(new MetroStation("NO_DRAW", 45.75681, 8.89056, "Main", "R22"));
         stations.add(new MetroStation("NO_DRAW", 45.75437, 8.89116, "Main", "R22"));
