@@ -65,7 +65,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Cascina Burrona", new String[]{"M2", "924"}, "tram.fill.tunnel", "Gessate", 8));
         interchanges.add(new InterchangeInfo("Vimodrone", new String[]{"M2"}, "tram.fill.tunnel", "Gessate", 9));
 
-        interchanges.add(new InterchangeInfo("Cologno Nord", new String[]{"M2", "701", "702", "707","z203", "z304", "z305", "z307", "z322", "z323", "z203", "z304", "z305", "z307", "z322", "z323"}, "bus.fill", "Cologno Nord", 0));
+        interchanges.add(new InterchangeInfo("Cologno Nord", new String[]{"M2", "701", "702", "707","z203", "z304", "z305", "z307", "z322", "z323"}, "bus.fill", "Cologno Nord", 0));
         interchanges.add(new InterchangeInfo("Cologno Centro", new String[]{"M2", "702", "707"}, "tram.fill.tunnel", "Cologno Nord", 1));
         interchanges.add(new InterchangeInfo("Cologno Sud", new String[]{"M2", "701", "707", "709"}, "tram.fill.tunnel", "Cologno Nord", 2));
 
