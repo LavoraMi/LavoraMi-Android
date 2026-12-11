@@ -928,7 +928,7 @@ public class InterchangesDB {
         /// Regionale R23
         interchanges.add(new InterchangeInfo("Domodossola", new String[]{"R23", "RE4"}, "lightrail", "Main", 0));
         interchanges.add(new InterchangeInfo("Vogogna Ossola", new String[]{"R23"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("Premosella Chiovenda", new String[]{"R23"}, "lightrail", "Main", 2));
+        interchanges.add(new InterchangeInfo("Premosello Chiovenda", new String[]{"R23"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Cuzzago", new String[]{"R23"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Mergozzo", new String[]{"R23"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Verbania - Pallanza", new String[]{"R23", "RE4"}, "lightrail", "Main", 5));
@@ -1103,7 +1103,7 @@ public class InterchangesDB {
         /// Regionale R41
         interchanges.add(new InterchangeInfo("Voghera", new String[]{"R41", "R33", "RE13", "REG", "RV"}, "lightrail", "Main", 0));
         interchanges.add(new InterchangeInfo("Casteggio", new String[]{"R41"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("San Giuletta", new String[]{"R41"}, "lightrail", "Main", 2));
+        interchanges.add(new InterchangeInfo("Santa Giuletta", new String[]{"R41"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Broni", new String[]{"R41", "R34"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Stradella", new String[]{"R41", "R34", "REG", "RV"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Arena Po", new String[]{"R41", "R34"}, "lightrail", "Main", 5));
@@ -1191,7 +1191,7 @@ public class InterchangesDB {
         /// RegioExpress RE6
         interchanges.add(new InterchangeInfo("Verona Porta Nuova", new String[]{"RE6", "R7", "REG"}, "lightrail", "Main", 0));
         interchanges.add(new InterchangeInfo("Peschiera Del Garda", new String[]{"RE6", "R7", "REG"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("Desenzano Sul Garda", new String[]{"RE6", "R7", "REG"}, "lightrail", "Main", 2));
+        interchanges.add(new InterchangeInfo("Desenzano Del Garda", new String[]{"RE6", "R7", "REG"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Brescia", new String[]{"RE6", "S31", "AV", "R1", "R3", "R4", "R5", "R7", "R8", "RE3"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Rovato", new String[]{"RE6", "R1", "R4", "R5", "R9"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Chiari", new String[]{"RE6", "R4"}, "lightrail", "Main", 5));
@@ -1440,7 +1440,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Arcimboldi Ateneo Nuovo", new String[]{"7", "87"}, "tram.fill", "Main", 12));
         interchanges.add(new InterchangeInfo("Largo Mattei", new String[]{"7", "86", "174"}, "tram.fill", "Main", 13));
         interchanges.add(new InterchangeInfo("Precotto M1", new String[]{"7", "M1", "NM1", "51", "86", "174"}, "tram.fill.tunnel", "Main", 14));
-        interchanges.add(new InterchangeInfo("Via Tremelloni", new String[]{"7"}, "tram.fill", "Main", 15));
+        interchanges.add(new InterchangeInfo("Tremelloni", new String[]{"7"}, "tram.fill", "Main", 15));
         interchanges.add(new InterchangeInfo("Via Tremelloni Via Anassagora", new String[]{"7"}, "tram.fill", "Main", 16));
         interchanges.add(new InterchangeInfo("Via Tremelloni Via Gassman", new String[]{"7", "86"}, "tram.fill", "Main", 17));
         interchanges.add(new InterchangeInfo("Via Tremelloni Via Tognazzi", new String[]{"7", "86"}, "tram.fill", "Main", 18));
