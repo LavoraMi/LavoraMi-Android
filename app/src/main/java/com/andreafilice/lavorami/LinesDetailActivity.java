@@ -2294,7 +2294,7 @@ public class LinesDetailActivity extends AppCompatActivity {
 
             case "Z501": return "Milano Famagosta - Binasco";
             case "Z509": return "Motta Visconti - Milano Famagosta";
-            case "Z510": return "Milano Famagosta - Lacchiarella - Giussano";
+            case "Z510": return "Milano Famagosta - Lacchiarella - Giussago";
             case "Z515": return "Milano Famagosta - Zibido";
             case "Z516": return "Milano Famagosta - Rosate - Besate";
 
