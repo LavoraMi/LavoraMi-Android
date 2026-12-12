@@ -259,11 +259,11 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Cavaria", new String[]{"S5", "RE5"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Gallarate", new String[]{"S5", "S30", "S50", "R21", "R23", "RV", "RE4", "RE5", "MXP1"}, "lightrail", "Main", 5));
         interchanges.add(new InterchangeInfo("Busto Arsizio", new String[]{"S5", "S50", "R21", "R23", "RV", "RE4", "RE5"}, "lightrail", "Main", 6));
-        interchanges.add(new InterchangeInfo("Legnano", new String[]{"S5", "R21", "R23", "RV", "RE5", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 7));
+        interchanges.add(new InterchangeInfo("Legnano", new String[]{"S5", "R21", "R23", "RV", "RE5", "REG", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Canegrate", new String[]{"S5", "R21", "z611"}, "lightrail", "Main", 8));
         interchanges.add(new InterchangeInfo("Parabiago", new String[]{"S5", "R21", "R23", "RE5", "z644"}, "lightrail", "Main", 9));
         interchanges.add(new InterchangeInfo("Vanzago Pogliano", new String[]{"S5", "RE5"}, "lightrail", "Main", 10));
-        interchanges.add(new InterchangeInfo("Rho", new String[]{"S5", "S6", "S11", "RV", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 11));
+        interchanges.add(new InterchangeInfo("Rho", new String[]{"S5", "S6", "S11", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 11));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"S5", "S6", "S11", "R21", "R23", "RE4", "RE5", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 12));
         interchanges.add(new InterchangeInfo("Milano Certosa", new String[]{"S5", "S6", "S11", "1", "12", "35", "40", "57"}, "lightrail", "Main", 13));
         interchanges.add(new InterchangeInfo("Milano Villapizzone", new String[]{"S5", "S6", "S11", "R6", "RE2"}, "lightrail", "Main", 14));
@@ -290,7 +290,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Corbetta Santo Stefano", new String[]{"S6", "RV", "z552", "z642"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Vittuone Arluno", new String[]{"S6", "RV", "z622", "z643"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Pregnana Milanese", new String[]{"S6", "z616", "z649"}, "lightrail", "Main", 5));
-        interchanges.add(new InterchangeInfo("Rho", new String[]{"S6", "S5", "S11", "RV", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 6));
+        interchanges.add(new InterchangeInfo("Rho", new String[]{"S6", "S5", "S11", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 6));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"S6", "S5", "S11", "R21", "R23", "RE4", "RE5", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Milano Certosa", new String[]{"S6", "S5", "S11", "1", "12", "35", "40", "57"}, "lightrail", "Main", 8));
         interchanges.add(new InterchangeInfo("Milano Villapizzone", new String[]{"S6", "S5", "S11", "R6", "RE2"}, "lightrail", "Main", 9));
@@ -313,7 +313,7 @@ public class InterchangesDB {
         /// Suburbano S7
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"S7", "S1", "S2", "S5", "S6", "S8", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "R34", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 0));
         interchanges.add(new InterchangeInfo("Milano Greco Pirelli", new String[]{"S7", "S8", "S9", "S10", "S11", "R4", "R13", "R14", "R38", "RE80", "7", "52", "81", "86", "174"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S7", "S8", "S9", "S10", "S11", "R13", "R14", "RE8", "RE80", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 2));
+        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S7", "S8", "S9", "S10", "S11", "R13", "R14", "RE8", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 2));
         interchanges.add(new InterchangeInfo("Monza", new String[]{"S7", "S8", "S9", "S10", "S11", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Monza Sobborghi", new String[]{"S7"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Villasanta", new String[]{"S7"}, "lightrail", "Main", 5));
@@ -337,7 +337,7 @@ public class InterchangesDB {
         /// Suburbano S8
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"S8", "S1", "S2", "S5", "S6", "S7", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "R34", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 0));
         interchanges.add(new InterchangeInfo("Milano Greco Pirelli", new String[]{"S8", "S7", "S9", "S10", "S11", "R4", "R13", "R14", "R38", "RE80", "7", "52", "81", "86", "174"}, "lightrail", "Main", 1));
-        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S8", "S7", "S9", "S10", "S11", "R13", "R14", "RE8", "RE80", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 2));
+        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S8", "S7", "S9", "S10", "S11", "R13", "R14", "RE8", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 2));
         interchanges.add(new InterchangeInfo("Monza", new String[]{"S8", "S7", "S9", "S10", "S11", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Arcore", new String[]{"S8", "R13", "R14", "z208", "z317", "z319"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Carnate Usmate", new String[]{"S8", "R13", "R14", "R15", "RE8", "z318", "z319"}, "lightrail", "Main", 5));
@@ -357,9 +357,9 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Seveso Baruccana", new String[]{"S9"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Seregno", new String[]{"S9", "S10", "S11", "R15", "RE80", "z115", "z116", "z166", "z228", "z231", "z232", "z233", "z242"}, "lightrail", "Main", 5));
         interchanges.add(new InterchangeInfo("Desio", new String[]{"S9", "S10", "S11", "RE80", "z250", "z251"}, "lightrail", "Main", 6));
-        interchanges.add(new InterchangeInfo("Lissone - Muggiò", new String[]{"S9", "S10", "S11", "z227", "z234", "z250"}, "lightrail", "Main", 7));
+        interchanges.add(new InterchangeInfo("Lissone - Muggiò", new String[]{"S9", "S10", "S11", "z227", "z234", "z238", "z250"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Monza", new String[]{"S9", "S7", "S8", "S10", "S11", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"}, "lightrail", "Main", 8));
-        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S9", "S7", "S8", "S10", "S11", "R13", "R14", "RE8", "RE80", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 9));
+        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S9", "S7", "S8", "S10", "S11", "R13", "R14", "RE8", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 9));
         interchanges.add(new InterchangeInfo("Milano Greco Pirelli", new String[]{"S9", "S7", "S8", "S10", "S11", "R4", "R13", "R14", "R38", "RE80", "7", "52", "81", "86", "174"}, "lightrail", "Main", 10));
         interchanges.add(new InterchangeInfo("Milano Lambrate", new String[]{"S9", "R4", "R6", "R34", "R38", "RE2", "RE6", "RE8", "RE11", "RE13", "RV", "M2", "NM2", "19", "39", "45", "54", "81", "93", "175", "924"}, "tram.fill.tunnel", "Main", 11));
         interchanges.add(new InterchangeInfo("Milano Forlanini", new String[]{"S9", "S5", "S6", "R38", "RE8", "RE13", "M4", "NM4", "27", "45", "175", "973", "N27"}, "tram.fill.tunnel", "Main", 12));
@@ -374,15 +374,15 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Albairate Vermezzo", new String[]{"S9", "S19", "R31", "z554"}, "lightrail", "Main", 21));
 
         /// Suburbano S11
-        interchanges.add(new InterchangeInfo("Rho", new String[]{"S11", "S5", "S6", "RV", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 0));
+        interchanges.add(new InterchangeInfo("Rho", new String[]{"S11", "S5", "S6", "431", "433", "z113", "z120", "z121", "z122", "z601", "z606", "z616", "z618"}, "lightrail", "Main", 0));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"S11", "S5", "S6", "R21", "R23", "RE4", "RE5", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 1));
         interchanges.add(new InterchangeInfo("Milano Certosa", new String[]{"S11", "S5", "S6", "1", "12", "35", "40", "57"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Milano Villapizzone", new String[]{"S11", "S5", "S6", "R6", "RE2"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"S11", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S10", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "R34", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Milano Greco Pirelli", new String[]{"S11", "S7", "S8", "S9", "S10", "R4", "R13", "R14", "R38", "RE80", "7", "52", "81", "86", "174"}, "lightrail", "Main", 5));
-        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S11", "S7", "S8", "S9", "S10", "R13", "R14", "RE8", "RE80", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 6));
+        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"S11", "S7", "S8", "S9", "S10", "R13", "R14", "RE8", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 6));
         interchanges.add(new InterchangeInfo("Monza", new String[]{"S11", "S7", "S8", "S9", "S10", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"}, "lightrail", "Main", 7));
-        interchanges.add(new InterchangeInfo("Lissone - Muggiò", new String[]{"S11", "S10", "S9", "z227", "z234", "z250"}, "lightrail", "Main", 8));
+        interchanges.add(new InterchangeInfo("Lissone - Muggiò", new String[]{"S11", "S10", "S9", "z227", "z234", "z238", "z250"}, "lightrail", "Main", 8));
         interchanges.add(new InterchangeInfo("Desio", new String[]{"S11", "S9", "S10", "RE80", "z250", "z251"}, "lightrail", "Main", 9));
         interchanges.add(new InterchangeInfo("Seregno", new String[]{"S11", "S9", "S10", "R15", "RE80", "z115", "z116", "z166", "z228", "z231", "z232", "z233", "z242"}, "lightrail", "Main", 10));
         interchanges.add(new InterchangeInfo("Camnago - Lentate", new String[]{"S11", "S4", "S10", "z150", "z160", "z166"}, "lightrail", "Main", 11));
@@ -816,7 +816,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Carnate Usmate", new String[]{"R14", "S8", "R13", "R15", "RE8", "z318", "z319"}, "lightrail", "Main", 6));
         interchanges.add(new InterchangeInfo("Arcore", new String[]{"R14", "S8", "R13", "z208", "z317", "z319"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Monza", new String[]{"R14", "S7", "S8", "S9", "S10", "S11", "R13", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"}, "lightrail", "Main", 8));
-        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"R14", "S7", "S8", "S9", "S10", "S11", "R13", "RE8", "RE80", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 9));
+        interchanges.add(new InterchangeInfo("Sesto San Giovanni", new String[]{"R14", "S7", "S8", "S9", "S10", "S11", "R13", "RE8", "M1", "NM1", "700", "702", "712", "727", "729", "z221", "z222", "z225", "z227", "z301"}, "tram.fill.tunnel", "Main", 9));
         interchanges.add(new InterchangeInfo("Milano Greco Pirelli", new String[]{"R14", "S7", "S8", "S9", "S10", "S11", "R4", "R13", "R38", "RE80", "7", "52", "81", "86", "174"}, "lightrail", "Main", 10));
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"R14", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R21", "R23", "R34", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 11));
 
@@ -894,7 +894,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Besnate", new String[]{"R21", "S30"}, "lightrail", "Main", 9));
         interchanges.add(new InterchangeInfo("Gallarate", new String[]{"R21", "S5", "S30", "S50", "R23", "RV", "RE4", "RE5", "MXP1"}, "lightrail", "Main", 10));
         interchanges.add(new InterchangeInfo("Busto Arsizio", new String[]{"R21", "S5", "S50", "R23", "RV", "RE4", "RE5"}, "lightrail", "Main", 11));
-        interchanges.add(new InterchangeInfo("Legnano", new String[]{"R21", "S5", "R23", "RV", "RE5", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 12));
+        interchanges.add(new InterchangeInfo("Legnano", new String[]{"R21", "S5", "R23", "RV", "RE5", "REG", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 12));
         interchanges.add(new InterchangeInfo("Canegrate", new String[]{"R21", "S5", "z611"}, "lightrail", "Main", 13));
         interchanges.add(new InterchangeInfo("Parabiago", new String[]{"R21", "S5", "R23", "RE5", "z644"}, "lightrail", "Main", 14));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"R21", "S5", "S6", "S11", "R23", "RE4", "RE5", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 15));
@@ -945,7 +945,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Casorate Sempione", new String[]{"R23"}, "lightrail", "Main", 16));
         interchanges.add(new InterchangeInfo("Gallarate", new String[]{"R23", "S5", "S30", "S50", "R21", "RV", "RE4", "RE5", "MXP1"}, "lightrail", "Main", 17));
         interchanges.add(new InterchangeInfo("Busto Arsizio", new String[]{"R23", "S5", "S50", "R21", "RV", "RE4", "RE5"}, "lightrail", "Main", 18));
-        interchanges.add(new InterchangeInfo("Legnano", new String[]{"R23", "S5", "R21", "RV", "RE5", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 19));
+        interchanges.add(new InterchangeInfo("Legnano", new String[]{"R23", "S5", "R21", "RV", "RE5", "REG", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 19));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"R23", "S5", "S6", "S11", "R21", "RE4", "RE5", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 20));
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"R23", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R34", "RE2", "RE5", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 21));
 
@@ -986,7 +986,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Milano Romolo", new String[]{"R31", "S9", "S19", "M2", "NM2", "47", "71", "90", "91", "324", "325", "z553"}, "tram.fill.tunnel", "Main", 3));
         interchanges.add(new InterchangeInfo("Milano San Cristoforo", new String[]{"R31", "S9", "S19", "M4", "NM4", "14", "47", "49", "95", "324", "325", "326", "351", "z553"}, "tram.fill.tunnel", "Main", 4));
         interchanges.add(new InterchangeInfo("Albairate Vermezzo", new String[]{"R31", "S9", "S19", "z554"}, "lightrail", "Main", 5));
-        interchanges.add(new InterchangeInfo("Abbiategrasso", new String[]{"R31", "z551", "z552", "z553", "z555", "z556", "z559"}, "bus.fill", "Main", 6));
+        interchanges.add(new InterchangeInfo("Abbiategrasso", new String[]{"R31", "z551", "z552", "z553", "z555", "z556", "z559", "z560"}, "bus.fill", "Main", 6));
         interchanges.add(new InterchangeInfo("Vigevano", new String[]{"R31"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Parona Lomellina", new String[]{"R31"}, "lightrail", "Main", 8));
         interchanges.add(new InterchangeInfo("Mortara", new String[]{"R31", "R25", "R32", "R36", "REG", "RV"}, "lightrail", "Main", 9));
@@ -1144,7 +1144,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Milano Villapizzone", new String[]{"RE2", "S5", "S6", "S11", "R6"}, "lightrail", "Milano Porta Garibaldi", 1));
 
         interchanges.add(new InterchangeInfo("Milano Lambrate", new String[]{"RE2", "S9", "R4", "R6", "R34", "R38", "RE6", "RE8", "RE11", "RE13", "RV", "M2", "NM2", "19", "39", "45", "54", "81", "93", "175", "924"}, "tram.fill.tunnel", "Main", 0));
-        interchanges.add(new InterchangeInfo("Pioltello Limito", new String[]{"RE2", "S5", "S6", "R4", "RE6", "z402"}, "lightrail", "Main", 1));
+        interchanges.add(new InterchangeInfo("Pioltello Limito", new String[]{"RE2", "S5", "S6", "R4", "RE6", "z402", "z409"}, "lightrail", "Main", 1));
         interchanges.add(new InterchangeInfo("Treviglio Ovest", new String[]{"RE2", "R2", "RV", "z405"}, "lightrail", "Main", 2));
         interchanges.add(new InterchangeInfo("Verdello Dalmine", new String[]{"RE2", "R2", "RV"}, "lightrail", "Main", 3));
         interchanges.add(new InterchangeInfo("Bergamo", new String[]{"RE2", "R1", "R2", "R5", "R7", "R14", "RV"}, "lightrail", "Main", 4));
@@ -1184,7 +1184,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Varese", new String[]{"RE5", "S5", "S40", "S50"}, "lightrail", "Main", 4));
         interchanges.add(new InterchangeInfo("Gallarate", new String[]{"RE5", "S5", "S50", "S30", "R21", "R23", "RV", "RE4", "MXP1"}, "lightrail", "Main", 5));
         interchanges.add(new InterchangeInfo("Busto Arsizio", new String[]{"RE5", "S5", "S50", "R21", "R23", "RV", "RE4"}, "lightrail", "Main", 6));
-        interchanges.add(new InterchangeInfo("Legnano", new String[]{"RE5", "S5", "R21", "R23", "RV", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 7));
+        interchanges.add(new InterchangeInfo("Legnano", new String[]{"RE5", "S5", "R21", "R23", "RV", "REG", "z112", "z601", "z602", "z611", "z627", "z636", "z642"}, "lightrail", "Main", 7));
         interchanges.add(new InterchangeInfo("Rho Fiera Milano", new String[]{"RE5", "S5", "S6", "S11", "R21", "R23", "RE4", "AV", "M1", "542", "561", "z110"}, "lightrail", "Main", 8));
         interchanges.add(new InterchangeInfo("Milano Porta Garibaldi", new String[]{"RE5", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "R34", "RE2", "MXP1", "M2", "NM2", "M5", "10", "33", "N25", "N26"}, "tram.fill.tunnel", "Main", 9));
 
