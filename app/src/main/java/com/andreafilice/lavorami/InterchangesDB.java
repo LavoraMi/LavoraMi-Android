@@ -1782,7 +1782,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Via Farini Via Ferrari", new String[]{"33", "2", "4", "10", "NM2", "70", "N25", "N26"}, "tram.fill", "Main", 3));
         interchanges.add(new InterchangeInfo("Stazione Garibaldi M2 M5", new String[]{"33", "M2", "NM2", "M5", "10", "S1", "S2", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S12", "S13", "AV", "R6", "R13", "R14", "R21", "R23", "R34", "RE2", "RE5", "MXP1", "N25", "N26"}, "tram.fill.tunnel", "Main", 4));
         interchanges.add(new InterchangeInfo("Viale Monte Grappa Via Gioia", new String[]{"33", "10"}, "tram.fill", "Main", 5));
-        interchanges.add(new InterchangeInfo("Piazzale Principessa Clotilde (Osp. Fatebenefratelli)", new String[]{"33", "Ospedale", "10", "43"}, "hospital", "Main", 6));
+        interchanges.add(new InterchangeInfo("Piazzale Principessa Clotilde (Osp. Fatebenefratelli)", new String[]{"33", context.getString(R.string.ospedaleInterchange), "10", "43"}, "hospital", "Main", 6));
         interchanges.add(new InterchangeInfo("Viale Monte Santo", new String[]{"33", "9", "10"}, "tram.fill", "Main", 7));
         interchanges.add(new InterchangeInfo("Repubblica M3", new String[]{"33", "M3", "NM3", "1", "9", "S1", "S2", "S5", "S6", "S12", "S13", "43"}, "tram.fill.tunnel", "Main", 8));
         interchanges.add(new InterchangeInfo("Viale Vittorio Veneto", new String[]{"33", "1", "9"}, "tram.fill", "Main", 9));
