@@ -1628,7 +1628,7 @@ public class InterchangesDB {
         interchanges.add(new InterchangeInfo("Castelbarco", new String[]{"15", "59", "71", "79"}, "tram.fill", "Main", 26));
         interchanges.add(new InterchangeInfo("Porta Lodovica", new String[]{"15", "9", "NM4", "59", "71", "79", "N25", "N26"}, "tram.fill", "Main", 27));
         interchanges.add(new InterchangeInfo("Corso Italia Via Lusardi", new String[]{"15", "N15"}, "tram.fill", "Main", 28));
-        interchanges.add(new InterchangeInfo("S. Sofia M4", new String[]{"15", "M4", "N15"}, "tram.fill", "Main", 29));
+        interchanges.add(new InterchangeInfo("S. Sofia M4", new String[]{"15", "M4", "NM4", "96", "97", "N15"}, "tram.fill", "Main", 29));
         interchanges.add(new InterchangeInfo("Corso Italia (Missori M3)", new String[]{"15", "M3", "NM3", "12", "16", "19", "24", "N15", "N24"}, "building.columns.fill", "Main", 30));
         interchanges.add(new InterchangeInfo("Duomo M1 M3", new String[]{"15", "M1", "NM1", "M3", "NM3", "2", "3", "12", "14", "16", "19", "60", "61", "N15", "N24", "N27"}, "building.columns.fill", "Main", 31));
 
