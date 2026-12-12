@@ -157,11 +157,11 @@ public class RoutesMetadata {
             case "Z322": return "Cologno Nord M2 - Vimercate - Bellusco - busnago - Trezzano d'adda - Porto d'Adda";
             case "Z323": return "Cologno Nord M2 - Brugherio - Cologno Monzese - Monza - Concorezzo - Vimercate";
 
-            case "Z501": return "Milano Famagosta - Binasco";
-            case "Z509": return "Motta Visconti - Milano Famagosta";
-            case "Z510": return "Milano Famagosta - Lacchiarella - Giussano";
-            case "Z515": return "Milano Famagosta - Zibido";
-            case "Z516": return "Milano Famagosta - Rosate - Besate";
+            case "Z501": return "Milano Famagosta - Assago - Rozzano - cassino scanasio - moirago -Zibido S.Giacomo, zibido san giacomo - Lacchiarella - Binasco";
+            case "Z509": return "Motta Visconti - Noviglio - santa corinna - Binasco - Vernate - Casorate primo - Milano Famagosta";
+            case "Z510": return "Milano Famagosta - Assago - Rozzano - cassino scanasio - moirago - Zibido s.giacomo, Zibido San Giacomo - casirate olona - Lacchiarella - Giussago";
+            case "Z515": return "Milano Famagosta - Assago - Rozzano - Cassino Scanasio - moirago - Zibido S.giacomo, Zibido San giacomo";
+            case "Z516": return "Milano Famagosta - Noviglio Santa Corinna - Rosate - Calvignasco - bubbiano - casate primo - motta visconti - Besate";
 
             case "Z551": return "Abbiategrasso - Bisceglie M1";
             case "Z552": return "Abbiategrasso - S.Stefano Ticino";
