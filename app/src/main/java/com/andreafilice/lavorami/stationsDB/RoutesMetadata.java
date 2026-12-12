@@ -163,15 +163,15 @@ public class RoutesMetadata {
             case "Z515": return "Milano Famagosta - Assago - Rozzano - Cassino Scanasio - moirago - Zibido S.giacomo, Zibido San giacomo";
             case "Z516": return "Milano Famagosta - Noviglio Santa Corinna - Rosate - Calvignasco - bubbiano - casate primo - motta visconti - Besate";
 
-            case "Z551": return "Abbiategrasso - Bisceglie M1";
-            case "Z552": return "Abbiategrasso - S.Stefano Ticino";
-            case "Z553": return "Abbiategrasso - Rosate - Milano Romolo M2";
-            case "Z554": return "Albairate - Albairate Vermezzo FS - Bubbiano";
-            case "Z555": return "Abbiategrasso - Binasco/Rosate";
-            case "Z556": return "Abbiategrasso FS - Motta Visconti";
+            case "Z551": return "Abbiategrasso - Cisliano - Bestazzo - Cusago - Assiano - Milano Bisceglie M1";
+            case "Z552": return "Abbiategrasso - Albairate - Cerello - Corbella - S.Stefano Ticino, santo stefano ticino";
+            case "Z553": return "Abbiategrasso - Vermezzo - Zelo Surrigone - Gudo Visconti - Rosate - Vigano - Gaggiano - Trezzano sul naviglio - Corsico - Milano Romolo M2";
+            case "Z554": return "Albairate - Vermezzo FS - Zelo Surrigone - Gudo Visconti - rosate - Calvignasco - Bubbiano";
+            case "Z555": return "Abbiategrasso - Vermezzo - Gudo Visconti - Mairano - Binasco - Rosate";
+            case "Z556": return "Abbiategrasso FS - Soria Vecchia - Vecchia Soria - Ozzero - Caselle - Morimondo - Coronate - Fallevecchia - Besate - Motta Visconti";
             case "Z557": return "Gaggiano (De Gasperi) - Gaggiano FS - San Vito";
-            case "Z559": return "Abbiategrasso FS - Magenta FS";
-            case "Z560": return "Abbiategrasso FS - Corsico - Bisceglie M1";
+            case "Z559": return "Abbiategrasso FS - Cassinetta di lugagnano - Robecco - Magenta FS";
+            case "Z560": return "Abbiategrasso FS - Vermezzo - Gaggiano - Trezzano sul Naviglio - Cesano Boscone - Corsico - Milano Bisceglie M1";
 
             case "Z401": return "Melzo FS - Vignate - Villa Fiorita M2";
             case "Z402": return "Cernusco M2 - Pioltello FS - S.Felice";
