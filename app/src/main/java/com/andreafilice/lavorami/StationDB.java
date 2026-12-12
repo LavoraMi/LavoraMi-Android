@@ -161,14 +161,14 @@ public class StationDB {
 
         interchanges.add(new InterchangeInfo(
             "Melzo FS",
-            new String[]{"R4", "S5", "S6", "z401", "z404", "z407", "z411"},
+            new String[]{"S5", "S6", "R4", "z401", "z404", "z407", "z411"},
             new String[]{"z401", "z411"},
             "train.side.front.car"
         ));
 
         interchanges.add(new InterchangeInfo(
             "Pioltello Limito FS",
-            new String[]{"R4", "RE2", "RE6", "S5", "S6", "z402", "z409"},
+            new String[]{"S5", "S6", "R4", "RE2", "RE6", "z402", "z409"},
             new String[]{"z402"},
             "train.side.front.car"
         ));
