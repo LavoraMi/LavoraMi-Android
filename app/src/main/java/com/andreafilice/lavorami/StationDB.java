@@ -217,7 +217,7 @@ public class StationDB {
 
         interchanges.add(new InterchangeInfo(
             "Monza FS",
-            new String[]{"S7", "S8", "S9", "S10", "S11", "R7", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"},
+            new String[]{"S7", "S8", "S9", "S10", "S11", "R13", "R14", "RE8", "RE80", "z203", "z205", "z219", "z221", "z222", "z228", "z314", "z321"},
             new String[]{"z203", "z205", "z219", "z221", "z222", "z228", "z321"},
             "train.side.front.car"
         ));
@@ -273,7 +273,7 @@ public class StationDB {
 
         interchanges.add(new InterchangeInfo(
             "Arcore FS",
-            new String[]{"S8", "R13", "R14", "RE8", "z208", "z317", "z319"},
+            new String[]{"S8", "R13", "R14", "z208", "z317", "z319"},
             new String[]{"z317", "z319"},
             "train.side.front.car"
         ));
